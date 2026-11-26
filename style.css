@@ -45,7 +45,7 @@ body[data-hero="a"] .hero-b, body[data-hero="b"] .hero-a { display: none; }
 
 /* ── 첫 화면 A: 큰 슬로건 ── */
 .hero-a { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); align-items: center; gap: 48px;
-  padding: 120px clamp(20px, 5vw, 80px) 90px; }
+  padding: 120px max(clamp(20px, 5vw, 80px), calc((100vw - 1640px) / 2)) 90px; }  /* 아주 넓은 모니터에서는 가운데로 모은다 */
 .hero-a-text { display: flex; flex-direction: column; gap: 28px; min-width: 0; }
 .slogan { margin: 0; font-family: var(--en); font-weight: 900; line-height: .92; letter-spacing: -.035em; color: var(--logo);
   font-size: clamp(54px, 9.2vw, 168px); text-transform: none; max-width: 100%; }
