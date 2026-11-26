@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ordot project · 오르닷프로젝트</title>
+<meta name="description" content="오르닷프로젝트 — 브랜딩, 패키지, 편집, 프로모션 디자인 스튜디오. 대구.">
+<meta name="theme-color" content="#231F20">
+<!-- 링크 미리보기(카카오톡·네이버 등). 주소를 바꾸면 아래 두 줄의 주소도 같이 바꾼다 -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bluesea1384-commits.github.io/">
+<meta property="og:title" content="ordot project · 오르닷프로젝트">
+<meta property="og:description" content="Branding · Packaging · Editorial · Promotion">
+<meta property="og:image" content="https://bluesea1384-commits.github.io/img/brand/card-mockup.jpg">
+<link rel="icon" href="img/brand/logo-orange.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar" id="topbar">
+  <a class="topbar-logo" href="#top" aria-label="오르닷프로젝트 처음으로"><img src="img/brand/logo-orange.png" alt="ordot project"></a>
+  <nav class="topbar-nav" aria-label="주요 메뉴">
+    <a href="#work">Work</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+  <!-- 첫 화면 A: 큰 슬로건 + 작은 로고 + 명함 -->
+  <section class="hero hero-a" data-hero="a" aria-label="소개">
+    <div class="hero-a-text">
+      <p class="eyebrow">ordot project · Visual Design Studio</p>
+      <h1 class="slogan" aria-label="From a dot to a brand.">
+        <span class="slogan-line">From a dot</span>
+        <span class="slogan-line">to a brand<span class="dot">.</span></span>
+      </h1>
+      <p class="hero-kr">점 하나에서 시작해, 오래 기억되는 브랜드까지.</p>
+      <ul class="services">
+        <li>Branding</li><li>Packaging</li><li>Editorial</li><li>Promotion</li>
+      </ul>
+    </div>
+    <figure class="hero-a-card">
+      <img src="img/brand/card-mockup.jpg" alt="오르닷프로젝트 명함 — 검정·주황 에폭시 인쇄" width="945" height="1162">
+    </figure>
+    <a class="scroll-cue" href="#work" aria-label="작업 보기">Work <span aria-hidden="true">↓</span></a>
+  </section>
+
+  <!-- 첫 화면 B: 로고 메인 -->
+  <section class="hero hero-b" data-hero="b" aria-label="소개">
+    <div class="hero-b-inner">
+      <img class="hero-b-logo" src="img/brand/logo-orange.png" alt="ordot project 오르닷프로젝트" width="1200" height="684">
+      <p class="hero-b-tag">From a dot to a brand.</p>
+      <ul class="services services-b">
+        <li>Branding</li><li>Packaging</li><li>Editorial</li><li>Promotion</li>
+      </ul>
+    </div>
+    <a class="scroll-cue" href="#work" aria-label="작업 보기">Work <span aria-hidden="true">↓</span></a>
+  </section>
+
+  <section class="work" id="work" aria-label="작업">
+    <aside class="work-side">
+      <img class="side-logo" src="img/brand/logo-black.png" alt="ordot project" width="1200" height="684">
+      <nav class="filters" id="filters" aria-label="카테고리"></nav>
+      <div class="side-contact">
+        <p class="side-label">Contact</p>
+        <a href="tel:01053182764">010.5318.2764</a>
+        <a href="mailto:bluesea1384@naver.com">bluesea1384@naver.com</a>
+        <p class="side-addr">대구시 수성구 청수로 274</p>
+      </div>
+    </aside>
+    <div class="work-main">
+      <div class="work-head">
+        <h2 id="work-title">All Work</h2>
+        <span class="work-count" id="work-count"></span>
+      </div>
+      <ul class="grid" id="grid"></ul>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-label="연락처">
+    <p class="eyebrow">Contact</p>
+    <h2 class="contact-title">Let’s start<br>your brand<span class="dot">.</span></h2>
+    <div class="contact-rows">
+      <a class="contact-big" href="tel:01053182764">010.5318.2764</a>
+      <a class="contact-mail" href="mailto:bluesea1384@naver.com">bluesea1384@naver.com</a>
+      <p>대구시 수성구 청수로 274 · F. 0504.077.2764</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span>© ordot project. All rights reserved.</span>
+  <span>Branding · Packaging · Editorial · Promotion</span>
+</footer>
+
+<!-- 프로젝트 상세 -->
+<div class="detail" id="detail" role="dialog" aria-modal="true" aria-labelledby="detail-title" hidden>
+  <div class="detail-bar">
+    <button class="detail-back" id="detail-back" type="button">← Work</button>
+    <img class="detail-logo" src="img/brand/logo-black.png" alt="" width="1200" height="684">
+  </div>
+  <article class="detail-body" id="detail-body"></article>
+</div>
+
+<!-- 첫 화면 비교용 버튼: 주소 끝에 ?compare 를 붙였을 때만 보인다 -->
+<div class="compare" id="compare" hidden>
+  <span>첫 화면</span>
+  <button type="button" data-set="a">A 슬로건</button>
+  <button type="button" data-set="b">B 로고</button>
+</div>
+
+<script src="data/projects.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
